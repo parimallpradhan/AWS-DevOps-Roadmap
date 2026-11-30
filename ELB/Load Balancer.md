@@ -203,9 +203,8 @@ Using ALB path-based routing:
 
 ### **Architecture**
 
-[Building a Highly Available and Load Balanced Web Server on AWS hosted on EC2 Instances, Target Group, and Application Load Balancer | by Miracle Chinedu Anunobi | Medium](https://images.openai.com/static-rsc-4/ti2j84UUstOsTkdUifds7-8QlQiBSgA_M9JhqmLuSrpKKlxhrLO8vkbKKcDFK3XzuMYbrNs0cbRWUrgjNGEUDxzqCaIwG9bPDKmD2EgOFm-HhBRDLqRT_uOHmh-d30Y-cu-uPy0a-7SJkPOSk-JWny5DglWRKfqWysb1SANEmp0?purpose=inline)
+<img width="977" height="657" alt="image" src="https://github.com/user-attachments/assets/0a88514a-8ad3-4c30-8b25-c54656a3e5e5" />
 
-[medium.com](https://medium.com/%40anunobimc/building-a-highly-available-and-load-balanced-web-server-on-aws-hosted-on-ec2-instances-target-fb8137b032ea?utm_source=chatgpt.com)
 
 ### **Prerequisites**
 
