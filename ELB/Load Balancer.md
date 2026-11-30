@@ -18,9 +18,8 @@ If all customers access the website through a single EC2 instance:
 
 To avoid this, we use an Elastic Load Balancer.
 
-[Creating a web application using AWS Auto Scaling and Elastic Load Balancer (ELB) - DEV Community](https://images.openai.com/static-rsc-4/7UhMym1TqtpBDuWKzL6OvzxrmBQmH87i8Iw_GATgvMvrYFF2cEvQaVk2SLyc9EzwDLHAzXswsGsVPvtGbEzqP9OF5Afh_ck7M6pFrjmz7WpZXpQwpJT6yBySU5QflcPFFWjrbE0OZyXJrnrcMruA_HYGEyL1NlRjPgTN7NPAFfE?purpose=inline)
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/3a495e8c-534d-4c1a-a90a-107a7936e42c" />
 
-[dev.to](https://dev.to/dhee-cloud/creating-a-web-application-using-aws-auto-scaling-and-elastic-load-balancer-elb-4j60?utm_source=chatgpt.com)
 
 The ELB receives incoming requests and distributes them across multiple healthy EC2 instances.
 
@@ -38,6 +37,13 @@ We use Elastic Load Balancing for the following reasons:
 | Better Performance  | Prevents a single server from handling all incoming requests.       |
 | SSL/TLS Termination | Handles HTTPS encryption and decryption at the load balancer.       |
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/c4d23c7c-4a1e-4d45-8333-6ba11e14ecf7" />
+
+
+
+
+
+
 **Real-Time Scenario:**
 
 An e-commerce company has three EC2 instances running the same application.
@@ -47,6 +53,15 @@ During a festival sale, 10,000 customers access the website.
 Instead of sending all requests to one EC2 instance, ELB distributes the requests across all three instances.
 
 If one EC2 instance fails, ELB stops forwarding traffic to that unhealthy instance.
+
+
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/9f96f0f4-fe0a-4323-95ed-655772674295" />
+
+
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/938da97d-ee5b-4f5b-b65a-ce9456995f12" />
+
 
 ## **3. KEY COMPONENTS**
 
@@ -85,15 +100,13 @@ If an EC2 instance stops responding to health checks, ELB stops forwarding reque
 
 ELB can distribute traffic across multiple Availability Zones to improve application availability.
 
-[Elastic Load Balancer trong AWS | Khóa học content](https://images.openai.com/static-rsc-4/S7WeyMtzwZmhEjai9EQZJ5d6UOIzp8us3hAmOvn_EeZ-wiqDG9MlUKRUqFT2fG5HYV9VXAolxot2xsvrvalydKS3ey0XEwvoR0HTyQXJVhlVo_Bl7b6mjUVLK2bX4aeN8sijGn5sW6OxOK3Ny7K-tmnzIb9SysF_Rlbyc-ZwzHU?purpose=inline)
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/fa77c8fc-80ba-4d25-89f2-fc57ea6eb65c" />
 
-[kungfutech.edu.vn](https://kungfutech.edu.vn/bai-viet/content/elastic-load-balancer?utm_source=chatgpt.com)
 
 ### **Types of Elastic Load Balancers**
 
 AWS provides four types of load balancers.
 
-[AWS Application Load Balancer (ALB) 使用時の注意点 | 大阪のAWSパートナー | ターン・アンド・フロンティア](https://images.openai.com/static-rsc-4/5fbOAgdONQgXRE6Z03PCMu1d7OHXttmaAjCUjdYNd4rw3vtZvvGOtu_VYtbbTJyVMWEWQ4yUBMrYP-H2B7QIrxV3nJfsoziMNAWJ4npbSsEhHGMeENXiLUDeRpU63VwyQZiiE4LfGogFFHbwytR_6ZMWTRPK8oYNRlKtCZB_HhU?purpose=inline)
 
 **1. Application Load Balancer (ALB)**
 
@@ -103,7 +116,9 @@ AWS provides four types of load balancers.
 
 Example: `/login` goes to the login service and `/payment` goes to the payment service.
 
-[File:AWS Simple Icons Networking Amazon Elastic Load Balancer.svg - Wikimedia Commons](https://images.openai.com/static-rsc-4/hneykRN0zEnE-szHXRuvZLiQk2oxsm2PeP2UbL8W9_II5RiYZ37rVrANYMM6tqePboCZJazBLUWKeVdoW2NT7ZrYpjciCLnuYJSOjDhAEbz63FoghDvgBBwmbmanJDu3XS9PrZ1Tf11hNqW7Z1HAPbQKhF7mXAXv1TIsKkxYNVA?purpose=inline)
+<img width="310" height="285" alt="image" src="https://github.com/user-attachments/assets/58d4341b-6cae-4f11-b5f7-398c69e6b245" />
+
+
 
 **2. Network Load Balancer (NLB)**
 
@@ -113,7 +128,8 @@ Example: `/login` goes to the login service and `/payment` goes to the payment s
 
 Example: High-performance gaming applications.
 
-[Workload Architecture - ELB Best Practices Guides](https://images.openai.com/static-rsc-4/B3EWhJ8MLlQ3RW71YQWBM-Jr6LkE1Im-iYr__BGr1CTVjFqdhGrRf3HdYlwpqbN5MU2-QTjkB6b19TTAWXFCYTY7wrMeOwanWHcnM48hBun1Jze9rbpMnDdp_9iA74tNk3QYyow3-v8OCj1upVwv24m5lzqd_UOcmtZIRQ2HYEw?purpose=inline)
+<img width="297" height="280" alt="image" src="https://github.com/user-attachments/assets/e1354daf-469f-4180-8b64-0ac1ee51c346" />
+
 
 **3. Gateway Load Balancer (GWLB)**
 
@@ -123,13 +139,17 @@ Example: High-performance gaming applications.
 
 Example: Firewall and intrusion detection systems.
 
-[Introduction To AWS ELB - Part Two](https://images.openai.com/static-rsc-4/P-j7GMLLga-vKajMGy-_beqd1qLVjq1jT34AXrDqLPwwOlsqJAXZPYgVHAH0xb2eUnGlVgm1T6MOZ0k1lMOcrWZJrwxE0gASdsrh3-hYHu-o2SpDcjmuSlvuB03zzzAbpo1aPYYK28mjH3mfkOzh6hM9N04Zs-ToW-Gq9PIZg-s?purpose=inline)
+<img width="306" height="268" alt="image" src="https://github.com/user-attachments/assets/83c4daa6-6f69-48a2-97a3-541c7fa5b17b" />
+
 
 **4. Classic Load Balancer (CLB)**
 
 - Supports Layer 4 and Layer 7 traffic.
 - Older generation load balancer.
 - Used mainly with legacy applications.
+
+<img width="306" height="267" alt="image" src="https://github.com/user-attachments/assets/57b928ef-1bbb-4d10-bc15-5e97cb629acb" />
+
 
 ## **4. USE CASES**
 
@@ -144,15 +164,18 @@ Example: Firewall and intrusion detection systems.
 - Register EC2 instances in a target group.
 - Distribute incoming traffic across the instances.
 
-[How To Create & Configure a AWS VPC, Auto-scaling Group, & Application Load Balancer | by Kara Caffee | Medium](https://images.openai.com/static-rsc-4/cOITy1nPiXst3kvdwiIRoo6Un6mV65DTo7PYcGq85McYfrK8Sq030cxLYd5Y4NzEqAObck_g0pqAqZaAOLsqTmUw5vaBATrKC8zpsSAZ7812FJz1OZaAtKfmG8k4K6ggogOnUjDNk-z-_tOF-jhyqXh03W_FDMPg3pUi-jK02Bw?purpose=inline)
 
-[medium.com](https://medium.com/%40karacaffee/how-to-create-configure-a-aws-vpc-auto-scaling-group-application-load-balancer-2dc05712aedd?utm_source=chatgpt.com)
+<img width="990" height="668" alt="image" src="https://github.com/user-attachments/assets/fb97b4da-46b2-41c5-afd4-3908f926d8da" />
+
 
 ### **Use Case 2: High Availability**
 
 **Scenario:** An application is running on EC2 instances in two Availability Zones.
 
 If one Availability Zone experiences an issue, the load balancer can route requests to healthy targets in the other Availability Zone.
+
+
+
 
 ### **Use Case 3: Microservices Application**
 
@@ -171,10 +194,6 @@ Using ALB path-based routing:
 | /products | Product Service |
 
 ## **5. HANDS-ON LAB**
-
-
-
-Beginner Level
 
 **Project: Configure an Application Load Balancer with Two EC2 Instances**
 
