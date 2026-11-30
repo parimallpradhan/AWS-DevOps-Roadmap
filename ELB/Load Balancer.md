@@ -309,13 +309,8 @@ http://my-application-alb-123456.ap-south-1.elb.amazonaws.com
 
 You should see either:
 
-Response 1
+<img width="1010" height="290" alt="image" src="https://github.com/user-attachments/assets/447d6109-133f-45bb-b85b-983b98c98640" />
 
-# **Welcome to Web Server 1**
-
-Response 2
-
-# **Welcome to Web Server 2**
 
 Refresh the browser multiple times to observe traffic distribution. The response is not guaranteed to alternate because ALB uses routing and connection behavior rather than strict round-robin alternation.
 
