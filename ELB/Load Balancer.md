@@ -175,6 +175,7 @@ Example: Firewall and intrusion detection systems.
 If one Availability Zone experiences an issue, the load balancer can route requests to healthy targets in the other Availability Zone.
 
 
+<img width="977" height="657" alt="image" src="https://github.com/user-attachments/assets/0a88514a-8ad3-4c30-8b25-c54656a3e5e5" />
 
 
 ### **Use Case 3: Microservices Application**
@@ -193,17 +194,18 @@ Using ALB path-based routing:
 | /payment  | Payment Service |
 | /products | Product Service |
 
+<img width="987" height="647" alt="image" src="https://github.com/user-attachments/assets/c11a1652-a57a-420a-9a1c-8355c67ee3f8" />
+
 ## **5. HANDS-ON LAB**
 
 **Project: Configure an Application Load Balancer with Two EC2 Instances**
-
-
 
 **Objective:** Create an Application Load Balancer and distribute incoming traffic between two EC2 instances.
 
 ### **Architecture**
 
-<img width="977" height="657" alt="image" src="https://github.com/user-attachments/assets/0a88514a-8ad3-4c30-8b25-c54656a3e5e5" />
+
+<img width="988" height="400" alt="image" src="https://github.com/user-attachments/assets/8aa17250-3b19-4923-b12a-a98d50e388d0" />
 
 
 ### **Prerequisites**
