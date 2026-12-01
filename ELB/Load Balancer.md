@@ -82,7 +82,7 @@ If one EC2 instance fails, ELB stops forwarding traffic to that unhealthy instan
 <img width="907" height="612" alt="image" src="https://github.com/user-attachments/assets/40e2d211-91b2-43d4-98a3-0dd676d31429" />
 
 
-- **Random:** Selects a backend server randomly for each incoming request.
+ - **Random:** Selects a backend server randomly for each incoming request.
 
 <img width="915" height="610" alt="image" src="https://github.com/user-attachments/assets/4e97ae59-57b2-45b7-9d20-fab504dfd40e" />
 
