@@ -22,6 +22,10 @@ This helps maintain application availability and control infrastructure costs.
 
 We use Auto Scaling for the following reasons:
 
+
+<img width="903" height="62" alt="image" src="https://github.com/user-attachments/assets/85d79aae-4d65-4715-96f2-e0c4488b1a26" />
+
+
 1. **High Availability:** Automatically replaces unhealthy EC2 instances.
 2. **Cost Optimization:** Removes unnecessary EC2 instances when traffic decreases.
 3. **Automatic Scaling:** Adds or removes instances based on application demand.
