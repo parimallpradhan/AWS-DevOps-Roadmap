@@ -1,0 +1,383 @@
+# **AWS Auto Scaling**
+
+[Faster scaling with Amazon EC2 Auto Scaling Target Tracking | AWS Compute Blog](https://images.openai.com/static-rsc-4/eoS4Yv9ysImij1W4L9ArMMD0o9VY9Ph-fVemDyPVxw_tOKiDLNa0ICfClHUu8rCjY_5sdieKvgm0tPkHr-BXAxCcPmKGnM_1jmONr5tDRFp1WTNb2WsKdln7lM_LCADINsqhNu4Vcs_ge6xO3oif-qVzwsdOoRYlLVuUsQ57qmg?purpose=inline)
+
+[aws.amazon.com](https://aws.amazon.com/blogs/compute/faster-scaling-with-amazon-ec2-auto-scaling-target-tracking/?utm_source=chatgpt.com)
+
+## **1. WHAT IS IT?**
+
+**AWS Auto Scaling** is an AWS service that automatically increases or decreases the number of resources based on application demand.
+
+In simple words, Auto Scaling automatically adds EC2 instances when traffic increases and removes unnecessary instances when traffic decreases.
+
+**Example:**
+
+- Normal traffic: 2 EC2 instances are running.
+- High traffic: Auto Scaling launches 2 additional EC2 instances.
+- Low traffic: Auto Scaling terminates unnecessary instances.
+
+This helps maintain application availability and control infrastructure costs.
+
+## **2. WHY DO WE USE IT?**
+
+We use Auto Scaling for the following reasons:
+
+1. **High Availability:** Automatically replaces unhealthy EC2 instances.
+2. **Cost Optimization:** Removes unnecessary EC2 instances when traffic decreases.
+3. **Automatic Scaling:** Adds or removes instances based on application demand.
+4. **Fault Tolerance:** Maintains the required number of healthy instances.
+5. **Performance:** Helps applications handle unexpected traffic increases.
+6. **Reduced Manual Work:** No need for administrators to manually launch or terminate instances.
+
+## **3. KEY COMPONENTS**
+
+[Auto Scaling Group trên AWS - Viblo](https://images.openai.com/static-rsc-4/Zh6rup_Ks5EDW44f2ZGz-bWpA2hWfKKxYswqAwWlUxF5W_upsI8lrJmYxnp676OCDJLcAH_jFUHYtuCzzfQL86CQ8gx6cer01sRy5C0EN6kl4x-VyT7hCU2apgxqFspjOzZAWMUgUubF3GhZ4KaMrjRVkTRMvkjScqYbTp6bWL4?purpose=inline)
+
+**1. Launch Template**
+
+Contains the configuration required to launch EC2 instances.
+
+- AMI ID
+- Instance type
+- Key pair
+- Security groups
+- Storage configuration
+
+[Cloud Icons | Amazon EC2 Auto Scaling](https://images.openai.com/static-rsc-4/RV5RCQ_JE1SDHjcuOSxUsM5P_aKaQKB4EfreRAJF_jAXkGlJ5FKP2Frfnwkd1qklhJo7AbnWi_C_J2GqCYTl97zIqL0xkDlmnlC5rIhFWE7qSbgnRp3KmgdBuIrvcHfAq9xTLdOmJM3p7MaqeGcl8if8xtdMDXFu7rpeR7r9NQg?purpose=inline)
+
+**2. Auto Scaling Group (ASG)**
+
+Manages a collection of EC2 instances and maintains the required capacity.
+
+Example: Minimum 1, Desired 2, Maximum 5.
+
+[What is AWS CloudWatch?](https://images.openai.com/static-rsc-4/PwwWGahzuUjQkCpZeDZO6of9qKfx7v_MBOMYB49a0J7TeQgZME05YNIdoh75INe1zj5_aAxFRdJ1XA0OhhevqXDrlsLkoSJcCVQi2ne-ZlSHh3QUJpVIJ25jrhAp6CayAajtav2pJYMq7lr0gMObYP_yhSzGKZQ1dLSKdgTYfE8?purpose=inline)
+
+**3. CloudWatch**
+
+Monitors EC2 metrics such as CPU utilization and triggers scaling actions through alarms.
+
+[List of AWS Icons | EdrawMax](https://images.openai.com/static-rsc-4/Uv5HBDJYyBFHisCIRFYDwHbak1g7Fvw7yDvTwgj8gv1GuE8L3f6ZyEaJVYCWoUvIYiELHxBglYGUq9pKn30TyVr4xxb2XR64I_g4uhX0E1QvbpPB-ZcENzmDFNKLfktrvoydmuY75Qu_5EZBjIPBneie7BEcYicO7F0RcnKnpgI?purpose=inline)
+
+**4. Scaling Policies**
+
+Define when and how Auto Scaling should add or remove instances.
+
+- Target Tracking Scaling
+- Step Scaling
+- Simple Scaling
+- Scheduled Scaling
+
+[Deep dive and Understand AWS Regions, Availability Zones and Edge Locations to secure your organization from Disaster | by Abhishek Dey | Medium](https://images.openai.com/static-rsc-4/GAVkNC5dqGyaxnb889yTE6TITpPf7dccfTJnfope-uxd0oQDXAWfltGEah_MxKq5OLWwSoxZPnJSgpRvbadJq3lIs9vaJptjgKU9Rox8gjqfizhxfDGfYDGbY8gaxO51u0pcUQewCMp90v0wmAhuk5FDlI7CdPnW8AVevzB15-k?purpose=inline)
+
+**5. Availability Zones**
+
+Distributes EC2 instances across multiple Availability Zones to improve availability.
+
+[AWS EC2 3/3 Health Checks Explained — What It Means and Why It Matters | by Partha Patnaik | Medium](https://images.openai.com/static-rsc-4/CRL0cC-tRIJP2v-QI9gSaKKWI33XWm00rpqRRBMKx_TO8rv5-cHiqJA-d8YK3NUb7ljgt1JglPE4iYrNRjGWml87POfiY1DOa5eOkY9nGMmblA-7xinniV_zeY6X5YdnJRxi1EMz2qj0froUv1l3zG9456CABdF0Ra-yMXcAyfc?purpose=inline)
+
+**6. Health Checks**
+
+Monitors instance health. If an instance becomes unhealthy, Auto Scaling can terminate and replace it.
+
+## **4. WHEN TO USE AUTO SCALING?**
+
+Use Auto Scaling when traffic is variable or unpredictable and the application must remain highly available.
+
+Typical situations:
+
+- Application traffic increases during business hours.
+- E-commerce websites experience sudden traffic spikes.
+- Applications need automatic recovery from instance failures.
+- Infrastructure needs to scale according to demand.
+- Organizations want to optimize AWS infrastructure costs.
+
+## **5. AUTO SCALING: USE CASES**
+
+### **Use Case 1: Festival Sale Traffic**
+
+[AWS for Retail: Complete Guide for eCommerce Teams](https://images.openai.com/static-rsc-4/fpKEb3pt9SSjoc9wgt-p2dWdlbPnxRzwUhKpoN9sCohAT7okEtStkn9LSnJYL2gvAFPQx9Bi4OzJ52cjKQ_xCXbk1TNBfO3dkhzSEaMjLr9wmWRbG2bXzBvYsoOqiRgoqHP7-XD9QaKk9Dgvh9OgJzil0kCjgSZEoHi1ZcHu5Kg?purpose=inline)
+
+[factualminds.com](https://www.factualminds.com/blog/aws-for-retail-complete-guide/?utm_source=chatgpt.com)
+
+**Scenario:**
+
+An e-commerce company runs a Diwali sale. Normally, 1,000 users access the website, but during the sale, traffic increases to 50,000 users.
+
+**Without Auto Scaling:**
+
+- Existing EC2 instances become overloaded.
+- Website response becomes slow.
+- Customers experience application failures.
+
+**With Auto Scaling:**
+
+- Automatically launches additional EC2 instances.
+- Distributes traffic across available instances using an Application Load Balancer.
+- Removes additional instances when traffic decreases.
+
+### **Use Case 2: Self-Healing Fleet**
+
+[Achieving Zero-Downtime Deploys on Amazon EC2 Instances | by Clearwater Analytics Engineering | cwan-engineering | Medium](https://images.openai.com/static-rsc-4/9MzPxeDFHsVZOt-N1f1mKeDLip8_pGwJ3Ms7z2lZZJzmy5jl8tF3TjGEDVKpVwbyV4SbhwnY7_6PtcTwlOCBLXPmCnHSYmE2wsTZ-XSeLos1krm1OH-AJ8tx_BHvZlLWAz06HIBXp1TEBZvAa1IUnS_oSNcWfqX8pLzYNYM0guo?purpose=inline)
+
+[medium.com](https://medium.com/cwan-engineering/achieving-zero-downtime-deploys-on-amazon-ec2-instances-50731f9d7df0?utm_source=chatgpt.com)
+
+**Scenario:**
+
+An application runs on 3 EC2 instances. Suddenly, one EC2 instance becomes unhealthy.
+
+**Without Auto Scaling:**
+
+- Administrator must identify the issue.
+- Manually terminate and launch another EC2 instance.
+
+**With Auto Scaling:**
+
+- Detects the unhealthy instance.
+- Terminates the unhealthy instance.
+- Automatically launches a replacement EC2 instance.
+- Maintains the desired capacity.
+
+### **Use Case 3: Scheduled Scaling**
+
+[When Traffic Spikes Stop Being Incidents: A Practical Guide to AWS Auto Scaling | by Vishal | Medium](https://images.openai.com/static-rsc-4/YJPeo67d8cTwY9DDObwQ_EoqvLlIgyi4dsCeCvA7UQb5C64oaQRP6UQYZ_VWoD1qkgOubVZ5rUZe6PT8I0gPzVPpGaFr6oXvvqJCuGuU-X8HIgCRsXZNlvNKBuOXnbqCk8W-Az5AiqBp1LTgqNKpGH31iLQYzHTBk_0f_Px_Nkw?purpose=inline)
+
+[medium.com](https://medium.com/%40vishal2159/when-traffic-spikes-stop-being-incidents-a-practical-guide-to-aws-auto-scaling-69be98260d15?utm_source=chatgpt.com)
+
+**Scenario:**
+
+A company's application is heavily used during office hours (9 AM–6 PM).
+
+**With Auto Scaling:**
+
+- 8:30 AM: Increase EC2 instances to 5.
+- 9 AM–6 PM: Handle business traffic.
+- 7 PM: Reduce EC2 instances to 2.
+- Night: Maintain minimum infrastructure.
+
+This helps reduce infrastructure costs.
+
+## **6. HANDS-ON LAB: CREATE AN AUTO SCALING GROUP**
+
+Beginner-friendly practical lab
+
+**Objective:** Create an Auto Scaling Group with minimum 1, desired 2, maximum 3 EC2 instances and observe automatic scaling based on CPU utilization.
+
+### **Architecture**
+
+[EC2 Auto Scaling Group Simple Scaling policy with AWS CLI | by Sourav Karmakar | Medium](https://images.openai.com/static-rsc-4/IgckJmAI4JZ8ckctBW6zD9D6-BWKEyM48uOulVCp6kjzqLX8zhynj3_cfDcfnD5H6f6vIukvPpdlIBkTLznWUOFcgbAbumxd-XBgfejBZFdTZu662hZlSy_LGgI7DXQDb8wFBAHHgG5cQTxkPNqAQveegBs2NHvP5zORiOWzOVw?purpose=inline)
+
+[souravkarmakar96.medium.com](https://souravkarmakar96.medium.com/ec2-auto-scaling-simple-scaling-policy-with-aws-cli-2dad6db3cfa3?utm_source=chatgpt.com)
+
+### **Step 1: Create a Launch Template**
+
+1. Open AWS Management Console.
+2. Search for EC2.
+3. Navigate to Launch Templates.
+4. Click Create launch template.
+5. Enter the following details:
+
+| Configuration  | Value                               |
+| -------------- | ----------------------------------- |
+| Name           | Demo-Launch-Template                |
+| AMI            | Amazon Linux                        |
+| Instance Type  | t2.micro or eligible available type |
+| Key Pair       | Select your key pair                |
+| Security Group | Allow SSH and HTTP                  |
+| Storage        | Default                             |
+
+Click **Create launch template**.
+
+### **Step 2: Create Auto Scaling Group**
+
+1. Navigate to EC2 → Auto Scaling Groups.
+2. Click Create Auto Scaling group.
+3. Enter name: `Demo-ASG`.
+4. Select the launch template created earlier.
+5. Select your VPC.
+6. Select at least two Availability Zones and suitable subnets.
+
+### **Step 3: Configure Group Size**
+
+Set the following values:
+
+**Auto Scaling Group Configuration**
+
+# **1**
+
+Minimum
+
+# **2**
+
+Desired
+
+# **3**
+
+Maximum
+
+These are the initial group capacity settings.
+
+Click Create Auto Scaling Group.
+
+### **Step 4: Configure Scaling Policy**
+
+1. Open your Auto Scaling Group.
+2. Navigate to Automatic Scaling.
+3. Click Create dynamic scaling policy.
+4. Select Target Tracking Scaling.
+5. Metric: Average CPU Utilization.
+6. Target value: 50%.
+7. Instance warmup: Configure an appropriate value, such as 120 seconds.
+
+Save the policy.
+
+### **Step 5: Generate CPU Load**
+
+Connect to one EC2 instance using SSH and execute:
+
+```
+sudo yum install stress -y
+```
+
+Generate CPU load:
+
+```
+stress --cpu 2 --timeout 600
+```
+
+This generates CPU load for 10 minutes.
+
+If the average CPU utilization remains above the target, Auto Scaling can launch another instance, subject to its scaling behavior and capacity limits.
+
+### **Step 6: Verify Auto Scaling**
+
+Navigate to:
+
+EC2 → Auto Scaling Groups → Demo-ASG → Instance Management
+
+Observe:
+
+- Initial: 2 EC2 instances.
+- High CPU utilization: Additional EC2 instance may launch.
+- Maximum: 3 EC2 instances.
+- After CPU load decreases: Auto Scaling may terminate an unnecessary instance.
+
+Expected Result
+
+The Auto Scaling Group automatically maintains the required number of EC2 instances according to the configured scaling policy.
+
+**Important:** For this lab, ensure your EC2 instance type supports the selected AMI and that your AWS account has sufficient EC2 quota. Remember to delete the resources after testing to avoid unnecessary charges.
+
+## **7. AUTO SCALING: INTERVIEW Q&A**
+
+**Q1. What is AWS Auto Scaling?**
+
+AWS Auto Scaling automatically increases or decreases computing resources based on application demand.
+
+**Q2. What is an Auto Scaling Group?**
+
+An Auto Scaling Group is a logical group of EC2 instances that maintains the required number of instances.
+
+**Q3. What are Minimum, Desired and Maximum capacities?**
+
+- Minimum: Lowest number of instances allowed.
+- Desired: Number of instances the group tries to maintain.
+- Maximum: Highest number of instances allowed.
+
+**Q4. What happens when an EC2 instance becomes unhealthy?**
+
+Auto Scaling can terminate the unhealthy instance and launch a replacement to maintain the desired capacity.
+
+**Q5. What is a Launch Template?**
+
+A Launch Template contains the configuration required to launch EC2 instances, such as AMI, instance type, key pair and security groups.
+
+**Q6. What is Target Tracking Scaling?**
+
+It automatically adjusts the number of instances to maintain a target metric value.
+
+Example: Maintain average CPU utilization around 50%.
+
+**Q7. What is the difference between Scale Out and Scale In?**
+
+- Scale Out: Adds more EC2 instances.
+- Scale In: Removes unnecessary EC2 instances.
+
+**Q8. What is Scheduled Scaling?**
+
+Scheduled Scaling increases or decreases the number of instances at predefined times.
+
+**Q9. What is the role of CloudWatch in Auto Scaling?**
+
+CloudWatch monitors metrics such as CPU utilization and provides alarms that can trigger scaling policies.
+
+**Q10. Can Auto Scaling work without an Application Load Balancer?**
+
+Yes. An Application Load Balancer is not mandatory for Auto Scaling. However, it is commonly used to distribute application traffic across instances.
+
+**Q11. What is the difference between Auto Scaling and Load Balancing?**
+
+| Auto Scaling                    | Load Balancing                     |
+| ------------------------------- | ---------------------------------- |
+| Adds or removes instances       | Distributes incoming traffic       |
+| Manages infrastructure capacity | Manages traffic distribution       |
+| Maintains desired capacity      | Routes requests to healthy targets |
+
+**Q12. What are the different types of scaling policies?**
+
+- Target Tracking Scaling
+- Step Scaling
+- Simple Scaling
+- Scheduled Scaling
+
+## **8. REAL-TIME INTERVIEW EXAMPLE**
+
+**Question: Explain how you implemented AWS Auto Scaling in your real-time project.**
+
+**Answer:**
+
+"In my e-commerce project, we hosted our application on AWS EC2 instances.
+
+During normal business hours, the application handled moderate traffic using two EC2 instances.
+
+During festival sales and promotional campaigns, traffic increased significantly, causing higher CPU utilization.
+
+To handle this situation, we implemented the following architecture:
+
+1. Created an EC2 Launch Template containing the application server configuration.
+2. Created an Auto Scaling Group with minimum 2, desired 2 and maximum 6 instances.
+3. Configured the Auto Scaling Group across multiple Availability Zones.
+4. Integrated an Application Load Balancer to distribute incoming traffic.
+5. Configured a Target Tracking Scaling Policy with a 60% average CPU utilization target.
+6. Used CloudWatch metrics to monitor CPU utilization.
+7. When traffic increased, Auto Scaling automatically launched additional EC2 instances.
+8. When traffic decreased, Auto Scaling removed unnecessary instances.
+
+As a result, the application could handle variable traffic without requiring manual EC2 provisioning, while maintaining availability and optimizing infrastructure costs."
+
+## **9. IMPORTANT CONCEPT TO REMEMBER**
+
+**How AWS Auto Scaling works**
+
+1. **User traffic increases**
+
+   More users access the application.
+2. **CloudWatch monitors CPU**
+
+   CPU utilization increases.
+3. **Scaling policy triggers**
+
+   Target Tracking determines that more capacity is needed.
+4. **Auto Scaling launches EC2**
+
+   Additional instances are created using the Launch Template.
+5. **Load Balancer distributes traffic**
+
+   New healthy instances become available to handle requests.
+6. **Traffic decreases**
+
+   Auto Scaling can scale in and remove unnecessary instances.
+
+**One-line interview explanation:**
+
+AWS Auto Scaling automatically maintains application capacity by launching or terminating EC2 instances based on demand, helping achieve high availability, better performance and cost optimization.
