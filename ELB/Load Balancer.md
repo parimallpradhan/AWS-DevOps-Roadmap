@@ -62,6 +62,32 @@ If one EC2 instance fails, ELB stops forwarding traffic to that unhealthy instan
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/938da97d-ee5b-4f5b-b65a-ce9456995f12" />
 
+## 🚦 Load Balancing Algorithms
+
+- **Round Robin:** Distributes incoming requests sequentially across all available backend servers.
+  
+  <img width="1275" height="555" alt="image" src="https://github.com/user-attachments/assets/72d85205-28e0-49f8-8092-6bb92e68a42f" />
+
+- **Least Connections:** Sends new requests to the backend server with the fewest active connections.
+
+<img width="920" height="418" alt="image" src="https://github.com/user-attachments/assets/b7f6ceed-7395-4d7f-b5fa-cd5453f098d1" />
+
+  
+- **Weighted Round Robin:** Distributes requests based on the assigned weight of each backend server. Servers with higher weights receive more requests.
+
+<img width="918" height="607" alt="image" src="https://github.com/user-attachments/assets/25e12af6-82d2-43f4-8c06-0aadb83c3ba8" />
+
+- **IP Hash:** Uses the client's IP address to determine which backend server receives the request. Requests from the same IP are generally routed to the same server.
+
+<img width="907" height="612" alt="image" src="https://github.com/user-attachments/assets/40e2d211-91b2-43d4-98a3-0dd676d31429" />
+
+
+- **Random:** Selects a backend server randomly for each incoming request.
+
+<img width="915" height="610" alt="image" src="https://github.com/user-attachments/assets/4e97ae59-57b2-45b7-9d20-fab504dfd40e" />
+
+
+
 
 ## **3. KEY COMPONENTS**
 
