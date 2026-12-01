@@ -382,6 +382,9 @@ As a result, the application could handle variable traffic without requiring man
 
    Auto Scaling can scale in and remove unnecessary instances.
 
+<img width="920" height="590" alt="image" src="https://github.com/user-attachments/assets/bfa77191-792f-413e-9845-0765eec13df8" />
+
+
 **One-line interview explanation:**
 
 AWS Auto Scaling automatically maintains application capacity by launching or terminating EC2 instances based on demand, helping achieve high availability, better performance and cost optimization.
