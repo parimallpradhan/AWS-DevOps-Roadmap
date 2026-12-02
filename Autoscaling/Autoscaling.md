@@ -64,27 +64,13 @@ Monitors EC2 metrics such as CPU utilization and triggers scaling actions throug
 
 **4. Scaling Policies**
 
+**Auto Scaling policies tell AWS when to add more EC2 instances and when to remove extra EC2 instances.**
 Define when and how Auto Scaling should add or remove instances.
 
 - Target Tracking Scaling
 - Step Scaling
 - Simple Scaling
 - Scheduled Scaling
-
-## **AWS Auto Scaling – Scaling Policies**
-
-In simple language, **Auto Scaling policies tell AWS when to add more EC2 instances and when to remove extra EC2 instances.**
-
-Imagine an e-commerce website:
-
-- Normal traffic: 1,000 users → 2 EC2 instances are enough.
-- Diwali sale: 50,000 users → 6 EC2 instances may be required.
-- After the sale: traffic decreases → extra EC2 instances can be removed.
-
-A scaling policy defines the rules for this process.
-
-There are four common scaling policy types:
-
 
 ## **1. Target Tracking Scaling**
 
