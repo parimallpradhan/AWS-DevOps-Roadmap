@@ -72,7 +72,149 @@ Define when and how Auto Scaling should add or remove instances.
 - Simple Scaling
 - Scheduled Scaling
 
-[Deep dive and Understand AWS Regions, Availability Zones and Edge Locations to secure your organization from Disaster | by Abhishek Dey | Medium](https://images.openai.com/static-rsc-4/GAVkNC5dqGyaxnb889yTE6TITpPf7dccfTJnfope-uxd0oQDXAWfltGEah_MxKq5OLWwSoxZPnJSgpRvbadJq3lIs9vaJptjgKU9Rox8gjqfizhxfDGfYDGbY8gaxO51u0pcUQewCMp90v0wmAhuk5FDlI7CdPnW8AVevzB15-k?purpose=inline)
+## **AWS Auto Scaling – Scaling Policies**
+
+In simple language, **Auto Scaling policies tell AWS when to add more EC2 instances and when to remove extra EC2 instances.**
+
+Imagine an e-commerce website:
+
+- Normal traffic: 1,000 users → 2 EC2 instances are enough.
+- Diwali sale: 50,000 users → 6 EC2 instances may be required.
+- After the sale: traffic decreases → extra EC2 instances can be removed.
+
+A scaling policy defines the rules for this process.
+
+There are four common scaling policy types:
+
+[How Auto Scaling Works in AWS](https://images.openai.com/static-rsc-4/bOfe-Qu29nIWERl_xLgZu4bs3qEh-Ym9vGJmvj36RjNgBsYpivix34Cblx2KSqTH2xQglC1y5QkxmWPC1GgnM7HNfcaj-D9ZsMC9Mvbmm5cclI7X7PZHsQNhq4unNjyA3L_iaagjFLYCFl6EFr730XkVWLnnULjwVeP_AvylQrI?purpose=inline)
+
+[Scaling Auto Scaling Groups with Multiple Step Scaling Policies in Terraform](https://images.openai.com/static-rsc-4/z5580J0XmFGQaapqyc4TFSwHq5Jia9BYNWrDPM1ASDNAiqFOfmA7PoXMPnAZ36gCHFtFg6Nkl3CAaRXFQo1wARrLqy4yk8rNTIpPYDljt3se0SqKVIw7JetdGM-SjWSl5nJNV11kOUqXmx-GQ35rdIw1_YcLuchp-7qGVqD8n2o?purpose=inline)
+
+[EC2 Auto Scaling Group Simple Scaling policy with AWS CLI | by Sourav Karmakar | Medium](https://images.openai.com/static-rsc-4/IgckJmAI4JZ8ckctBW6zD9D6-BWKEyM48uOulVCp6kjzqLX8zhynj3_cfDcfnD5H6f6vIukvPpdlIBkTLznWUOFcgbAbumxd-XBgfejBZFdTZu662hZlSy_LGgI7DXQDb8wFBAHHgG5cQTxkPNqAQveegBs2NHvP5zORiOWzOVw?purpose=inline)
+
+5
+
+## **1. Target Tracking Scaling**
+
+Most commonly used
+
+**Concept:** Maintain a particular metric at a target value.
+
+You tell AWS: "Keep the average CPU utilization around 50%."
+
+AWS automatically adds or removes EC2 instances to maintain that target.
+
+[How Auto Scaling Works in AWS](https://images.openai.com/static-rsc-4/bOfe-Qu29nIWERl_xLgZu4bs3qEh-Ym9vGJmvj36RjNgBsYpivix34Cblx2KSqTH2xQglC1y5QkxmWPC1GgnM7HNfcaj-D9ZsMC9Mvbmm5cclI7X7PZHsQNhq4unNjyA3L_iaagjFLYCFl6EFr730XkVWLnnULjwVeP_AvylQrI?purpose=inline)
+
+[techopsexamples.com](https://www.techopsexamples.com/p/how-auto-scaling-works-in-aws?utm_source=chatgpt.com)
+
+### **Example**
+
+| Average CPU          | Auto Scaling action    |
+| -------------------- | ---------------------- |
+| CPU increases to 80% | Add EC2 instances      |
+| CPU stays around 50% | Maintain capacity      |
+| CPU decreases to 20% | Remove extra instances |
+
+**Real-world use case:** An e-commerce website wants to maintain CPU utilization around 50% throughout the day.
+
+**Remember:** You set the target. AWS manages the scaling automatically.
+
+## **2. Step Scaling**
+
+**Concept:** Scale by different amounts depending on how much the metric exceeds or falls below a threshold.
+
+You define multiple steps or ranges.
+
+[Scaling Auto Scaling Groups with Multiple Step Scaling Policies in Terraform](https://images.openai.com/static-rsc-4/z5580J0XmFGQaapqyc4TFSwHq5Jia9BYNWrDPM1ASDNAiqFOfmA7PoXMPnAZ36gCHFtFg6Nkl3CAaRXFQo1wARrLqy4yk8rNTIpPYDljt3se0SqKVIw7JetdGM-SjWSl5nJNV11kOUqXmx-GQ35rdIw1_YcLuchp-7qGVqD8n2o?purpose=inline)
+
+[shiftasia.com](https://shiftasia.com/community/scaling-auto-scaling-groups-with-multiple-step-scaling-policies-in-terraform/?utm_source=chatgpt.com)
+
+### **Example**
+
+Suppose CPU utilization exceeds 60%.
+
+| CPU utilization | Action    |
+| --------------- | --------- |
+| 60%–70%         | Add 1 EC2 |
+| 70%–85%         | Add 2 EC2 |
+| Above 85%       | Add 3 EC2 |
+
+If CPU utilization decreases, you can configure scale-in steps as well.
+
+**Real-world use case:** During a sale, traffic increases gradually or suddenly. The company wants to add more instances based on the severity of the traffic.
+
+**Remember:** Bigger problem = bigger scaling action.
+
+## **3. Simple Scaling**
+
+**Concept:** Perform one scaling action when a CloudWatch alarm is triggered.
+
+Simple Scaling typically uses a cooldown period after the scaling action, during which Auto Scaling waits before another simple scaling action.
+
+[EC2 Auto Scaling Group Simple Scaling policy with AWS CLI | by Sourav Karmakar | Medium](https://images.openai.com/static-rsc-4/IgckJmAI4JZ8ckctBW6zD9D6-BWKEyM48uOulVCp6kjzqLX8zhynj3_cfDcfnD5H6f6vIukvPpdlIBkTLznWUOFcgbAbumxd-XBgfejBZFdTZu662hZlSy_LGgI7DXQDb8wFBAHHgG5cQTxkPNqAQveegBs2NHvP5zORiOWzOVw?purpose=inline)
+
+[souravkarmakar96.medium.com](https://souravkarmakar96.medium.com/ec2-auto-scaling-simple-scaling-policy-with-aws-cli-2dad6db3cfa3?utm_source=chatgpt.com)
+
+### **Example**
+
+You configure:
+
+- CPU utilization greater than 70%
+- Action: Add 1 EC2 instance
+- Cooldown: 300 seconds
+
+When CPU exceeds 70%, Auto Scaling adds one instance.
+
+Then it waits for the cooldown period before another simple scaling action.
+
+**Real-world use case:** A small application needs a basic rule to add one EC2 instance when CPU becomes high.
+
+**Remember:** One alarm → one scaling action → cooldown.
+
+## **4. Scheduled Scaling**
+
+**Concept:** Scale EC2 instances at a specific date and time.
+
+This is useful when you already know when traffic will increase or decrease.
+
+[When Traffic Spikes Stop Being Incidents: A Practical Guide to AWS Auto Scaling | by Vishal | Medium](https://images.openai.com/static-rsc-4/YJPeo67d8cTwY9DDObwQ_EoqvLlIgyi4dsCeCvA7UQb5C64oaQRP6UQYZ_VWoD1qkgOubVZ5rUZe6PT8I0gPzVPpGaFr6oXvvqJCuGuU-X8HIgCRsXZNlvNKBuOXnbqCk8W-Az5AiqBp1LTgqNKpGH31iLQYzHTBk_0f_Px_Nkw?purpose=inline)
+
+[medium.com](https://medium.com/%40vishal2159/when-traffic-spikes-stop-being-incidents-a-practical-guide-to-aws-auto-scaling-69be98260d15?utm_source=chatgpt.com)
+
+### **Example**
+
+An online shopping website expects more customers every evening.
+
+| Time  | Desired EC2 capacity        |
+| ----- | --------------------------- |
+| 9 AM  | 2 EC2 instances             |
+| 6 PM  | Increase to 5 EC2 instances |
+| 11 PM | Reduce to 2 EC2 instances   |
+
+AWS changes the desired capacity according to the schedule.
+
+**Real-world use case:** A company expects high traffic during office hours, a daily sale, or a planned event.
+
+**Remember:** Known time → scheduled scaling.
+
+## **Quick comparison**
+
+| Policy            | How it works                                    | Best suited for                           |
+| ----------------- | ----------------------------------------------- | ----------------------------------------- |
+| Target Tracking   | Maintains a target metric                       | Normal applications with changing traffic |
+| Step Scaling      | Scales by different amounts based on thresholds | Different levels of traffic spikes        |
+| Simple Scaling    | Performs a scaling action with cooldown         | Basic, older-style scaling configuration  |
+| Scheduled Scaling | Scales at a predefined time                     | Predictable traffic patterns              |
+
+### **Easy way to remember**
+
+- **Target Tracking:** Maintain a target.
+- **Step Scaling:** Scale in steps.
+- **Simple Scaling:** One action, then cooldown.
+- **Scheduled Scaling:** Scale at a scheduled time.
+
+For a modern AWS application, Target Tracking is often a good starting point because AWS automatically adjusts capacity to maintain the configured metric.
 
 **5. Availability Zones**
 
