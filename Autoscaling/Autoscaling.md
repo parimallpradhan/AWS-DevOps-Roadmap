@@ -1,14 +1,14 @@
 # **AWS Auto Scaling**
 
-[Faster scaling with Amazon EC2 Auto Scaling Target Tracking | AWS Compute Blog](https://images.openai.com/static-rsc-4/eoS4Yv9ysImij1W4L9ArMMD0o9VY9Ph-fVemDyPVxw_tOKiDLNa0ICfClHUu8rCjY_5sdieKvgm0tPkHr-BXAxCcPmKGnM_1jmONr5tDRFp1WTNb2WsKdln7lM_LCADINsqhNu4Vcs_ge6xO3oif-qVzwsdOoRYlLVuUsQ57qmg?purpose=inline)
-
-[aws.amazon.com](https://aws.amazon.com/blogs/compute/faster-scaling-with-amazon-ec2-auto-scaling-target-tracking/?utm_source=chatgpt.com)
-
 ## **1. WHAT IS IT?**
 
 **AWS Auto Scaling** is an AWS service that automatically increases or decreases the number of resources based on application demand.
 
 In simple words, Auto Scaling automatically adds EC2 instances when traffic increases and removes unnecessary instances when traffic decreases.
+
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/74929b2c-9aa6-4782-b9ce-34981cc93ca8" />
+
 
 **Example:**
 
@@ -100,9 +100,7 @@ Typical situations:
 
 ### **Use Case 1: Festival Sale Traffic**
 
-[AWS for Retail: Complete Guide for eCommerce Teams](https://images.openai.com/static-rsc-4/fpKEb3pt9SSjoc9wgt-p2dWdlbPnxRzwUhKpoN9sCohAT7okEtStkn9LSnJYL2gvAFPQx9Bi4OzJ52cjKQ_xCXbk1TNBfO3dkhzSEaMjLr9wmWRbG2bXzBvYsoOqiRgoqHP7-XD9QaKk9Dgvh9OgJzil0kCjgSZEoHi1ZcHu5Kg?purpose=inline)
 
-[factualminds.com](https://www.factualminds.com/blog/aws-for-retail-complete-guide/?utm_source=chatgpt.com)
 
 **Scenario:**
 
@@ -114,11 +112,18 @@ An e-commerce company runs a Diwali sale. Normally, 1,000 users access the websi
 - Website response becomes slow.
 - Customers experience application failures.
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/dde14d5b-7431-48c1-a2e2-a456a84fb781" />
+
+
 **With Auto Scaling:**
 
 - Automatically launches additional EC2 instances.
 - Distributes traffic across available instances using an Application Load Balancer.
 - Removes additional instances when traffic decreases.
+
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/34183291-d2bc-4c95-a4b2-91c17f23ffd4" />
+
 
 ### **Use Case 2: Self-Healing Fleet**
 
@@ -134,6 +139,9 @@ An application runs on 3 EC2 instances. Suddenly, one EC2 instance becomes unhea
 
 - Administrator must identify the issue.
 - Manually terminate and launch another EC2 instance.
+
+  <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/fabf17ec-70c6-4637-bc18-9af6f46f535b" />
+
 
 **With Auto Scaling:**
 
