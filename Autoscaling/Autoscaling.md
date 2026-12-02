@@ -35,7 +35,6 @@ We use Auto Scaling for the following reasons:
 
 ## **3. KEY COMPONENTS**
 
-[Auto Scaling Group trên AWS - Viblo](https://images.openai.com/static-rsc-4/Zh6rup_Ks5EDW44f2ZGz-bWpA2hWfKKxYswqAwWlUxF5W_upsI8lrJmYxnp676OCDJLcAH_jFUHYtuCzzfQL86CQ8gx6cer01sRy5C0EN6kl4x-VyT7hCU2apgxqFspjOzZAWMUgUubF3GhZ4KaMrjRVkTRMvkjScqYbTp6bWL4?purpose=inline)
 
 **1. Launch Template**
 
@@ -47,7 +46,7 @@ Contains the configuration required to launch EC2 instances.
 - Security groups
 - Storage configuration
 
-[Cloud Icons | Amazon EC2 Auto Scaling](https://images.openai.com/static-rsc-4/RV5RCQ_JE1SDHjcuOSxUsM5P_aKaQKB4EfreRAJF_jAXkGlJ5FKP2Frfnwkd1qklhJo7AbnWi_C_J2GqCYTl97zIqL0xkDlmnlC5rIhFWE7qSbgnRp3KmgdBuIrvcHfAq9xTLdOmJM3p7MaqeGcl8if8xtdMDXFu7rpeR7r9NQg?purpose=inline)
+
 
 **2. Auto Scaling Group (ASG)**
 
@@ -55,13 +54,13 @@ Manages a collection of EC2 instances and maintains the required capacity.
 
 Example: Minimum 1, Desired 2, Maximum 5.
 
-[What is AWS CloudWatch?](https://images.openai.com/static-rsc-4/PwwWGahzuUjQkCpZeDZO6of9qKfx7v_MBOMYB49a0J7TeQgZME05YNIdoh75INe1zj5_aAxFRdJ1XA0OhhevqXDrlsLkoSJcCVQi2ne-ZlSHh3QUJpVIJ25jrhAp6CayAajtav2pJYMq7lr0gMObYP_yhSzGKZQ1dLSKdgTYfE8?purpose=inline)
+
 
 **3. CloudWatch**
 
 Monitors EC2 metrics such as CPU utilization and triggers scaling actions through alarms.
 
-[List of AWS Icons | EdrawMax](https://images.openai.com/static-rsc-4/Uv5HBDJYyBFHisCIRFYDwHbak1g7Fvw7yDvTwgj8gv1GuE8L3f6ZyEaJVYCWoUvIYiELHxBglYGUq9pKn30TyVr4xxb2XR64I_g4uhX0E1QvbpPB-ZcENzmDFNKLfktrvoydmuY75Qu_5EZBjIPBneie7BEcYicO7F0RcnKnpgI?purpose=inline)
+
 
 **4. Scaling Policies**
 
@@ -86,13 +85,6 @@ A scaling policy defines the rules for this process.
 
 There are four common scaling policy types:
 
-[How Auto Scaling Works in AWS](https://images.openai.com/static-rsc-4/bOfe-Qu29nIWERl_xLgZu4bs3qEh-Ym9vGJmvj36RjNgBsYpivix34Cblx2KSqTH2xQglC1y5QkxmWPC1GgnM7HNfcaj-D9ZsMC9Mvbmm5cclI7X7PZHsQNhq4unNjyA3L_iaagjFLYCFl6EFr730XkVWLnnULjwVeP_AvylQrI?purpose=inline)
-
-[Scaling Auto Scaling Groups with Multiple Step Scaling Policies in Terraform](https://images.openai.com/static-rsc-4/z5580J0XmFGQaapqyc4TFSwHq5Jia9BYNWrDPM1ASDNAiqFOfmA7PoXMPnAZ36gCHFtFg6Nkl3CAaRXFQo1wARrLqy4yk8rNTIpPYDljt3se0SqKVIw7JetdGM-SjWSl5nJNV11kOUqXmx-GQ35rdIw1_YcLuchp-7qGVqD8n2o?purpose=inline)
-
-[EC2 Auto Scaling Group Simple Scaling policy with AWS CLI | by Sourav Karmakar | Medium](https://images.openai.com/static-rsc-4/IgckJmAI4JZ8ckctBW6zD9D6-BWKEyM48uOulVCp6kjzqLX8zhynj3_cfDcfnD5H6f6vIukvPpdlIBkTLznWUOFcgbAbumxd-XBgfejBZFdTZu662hZlSy_LGgI7DXQDb8wFBAHHgG5cQTxkPNqAQveegBs2NHvP5zORiOWzOVw?purpose=inline)
-
-5
 
 ## **1. Target Tracking Scaling**
 
@@ -104,9 +96,6 @@ You tell AWS: "Keep the average CPU utilization around 50%."
 
 AWS automatically adds or removes EC2 instances to maintain that target.
 
-[How Auto Scaling Works in AWS](https://images.openai.com/static-rsc-4/bOfe-Qu29nIWERl_xLgZu4bs3qEh-Ym9vGJmvj36RjNgBsYpivix34Cblx2KSqTH2xQglC1y5QkxmWPC1GgnM7HNfcaj-D9ZsMC9Mvbmm5cclI7X7PZHsQNhq4unNjyA3L_iaagjFLYCFl6EFr730XkVWLnnULjwVeP_AvylQrI?purpose=inline)
-
-[techopsexamples.com](https://www.techopsexamples.com/p/how-auto-scaling-works-in-aws?utm_source=chatgpt.com)
 
 ### **Example**
 
@@ -126,9 +115,6 @@ AWS automatically adds or removes EC2 instances to maintain that target.
 
 You define multiple steps or ranges.
 
-[Scaling Auto Scaling Groups with Multiple Step Scaling Policies in Terraform](https://images.openai.com/static-rsc-4/z5580J0XmFGQaapqyc4TFSwHq5Jia9BYNWrDPM1ASDNAiqFOfmA7PoXMPnAZ36gCHFtFg6Nkl3CAaRXFQo1wARrLqy4yk8rNTIpPYDljt3se0SqKVIw7JetdGM-SjWSl5nJNV11kOUqXmx-GQ35rdIw1_YcLuchp-7qGVqD8n2o?purpose=inline)
-
-[shiftasia.com](https://shiftasia.com/community/scaling-auto-scaling-groups-with-multiple-step-scaling-policies-in-terraform/?utm_source=chatgpt.com)
 
 ### **Example**
 
@@ -152,9 +138,6 @@ If CPU utilization decreases, you can configure scale-in steps as well.
 
 Simple Scaling typically uses a cooldown period after the scaling action, during which Auto Scaling waits before another simple scaling action.
 
-[EC2 Auto Scaling Group Simple Scaling policy with AWS CLI | by Sourav Karmakar | Medium](https://images.openai.com/static-rsc-4/IgckJmAI4JZ8ckctBW6zD9D6-BWKEyM48uOulVCp6kjzqLX8zhynj3_cfDcfnD5H6f6vIukvPpdlIBkTLznWUOFcgbAbumxd-XBgfejBZFdTZu662hZlSy_LGgI7DXQDb8wFBAHHgG5cQTxkPNqAQveegBs2NHvP5zORiOWzOVw?purpose=inline)
-
-[souravkarmakar96.medium.com](https://souravkarmakar96.medium.com/ec2-auto-scaling-simple-scaling-policy-with-aws-cli-2dad6db3cfa3?utm_source=chatgpt.com)
 
 ### **Example**
 
@@ -178,9 +161,6 @@ Then it waits for the cooldown period before another simple scaling action.
 
 This is useful when you already know when traffic will increase or decrease.
 
-[When Traffic Spikes Stop Being Incidents: A Practical Guide to AWS Auto Scaling | by Vishal | Medium](https://images.openai.com/static-rsc-4/YJPeo67d8cTwY9DDObwQ_EoqvLlIgyi4dsCeCvA7UQb5C64oaQRP6UQYZ_VWoD1qkgOubVZ5rUZe6PT8I0gPzVPpGaFr6oXvvqJCuGuU-X8HIgCRsXZNlvNKBuOXnbqCk8W-Az5AiqBp1LTgqNKpGH31iLQYzHTBk_0f_Px_Nkw?purpose=inline)
-
-[medium.com](https://medium.com/%40vishal2159/when-traffic-spikes-stop-being-incidents-a-practical-guide-to-aws-auto-scaling-69be98260d15?utm_source=chatgpt.com)
 
 ### **Example**
 
@@ -220,7 +200,7 @@ For a modern AWS application, Target Tracking is often a good starting point bec
 
 Distributes EC2 instances across multiple Availability Zones to improve availability.
 
-[AWS EC2 3/3 Health Checks Explained — What It Means and Why It Matters | by Partha Patnaik | Medium](https://images.openai.com/static-rsc-4/CRL0cC-tRIJP2v-QI9gSaKKWI33XWm00rpqRRBMKx_TO8rv5-cHiqJA-d8YK3NUb7ljgt1JglPE4iYrNRjGWml87POfiY1DOa5eOkY9nGMmblA-7xinniV_zeY6X5YdnJRxi1EMz2qj0froUv1l3zG9456CABdF0Ra-yMXcAyfc?purpose=inline)
+
 
 **6. Health Checks**
 
