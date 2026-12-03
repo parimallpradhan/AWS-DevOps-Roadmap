@@ -235,10 +235,6 @@ An e-commerce company runs a Diwali sale. Normally, 1,000 users access the websi
 
 ### **Use Case 2: Self-Healing Fleet**
 
-[Achieving Zero-Downtime Deploys on Amazon EC2 Instances | by Clearwater Analytics Engineering | cwan-engineering | Medium](https://images.openai.com/static-rsc-4/9MzPxeDFHsVZOt-N1f1mKeDLip8_pGwJ3Ms7z2lZZJzmy5jl8tF3TjGEDVKpVwbyV4SbhwnY7_6PtcTwlOCBLXPmCnHSYmE2wsTZ-XSeLos1krm1OH-AJ8tx_BHvZlLWAz06HIBXp1TEBZvAa1IUnS_oSNcWfqX8pLzYNYM0guo?purpose=inline)
-
-[medium.com](https://medium.com/cwan-engineering/achieving-zero-downtime-deploys-on-amazon-ec2-instances-50731f9d7df0?utm_source=chatgpt.com)
-
 **Scenario:**
 
 An application runs on 3 EC2 instances. Suddenly, one EC2 instance becomes unhealthy.
@@ -259,10 +255,6 @@ An application runs on 3 EC2 instances. Suddenly, one EC2 instance becomes unhea
 - Maintains the desired capacity.
 
 ### **Use Case 3: Scheduled Scaling**
-
-[When Traffic Spikes Stop Being Incidents: A Practical Guide to AWS Auto Scaling | by Vishal | Medium](https://images.openai.com/static-rsc-4/YJPeo67d8cTwY9DDObwQ_EoqvLlIgyi4dsCeCvA7UQb5C64oaQRP6UQYZ_VWoD1qkgOubVZ5rUZe6PT8I0gPzVPpGaFr6oXvvqJCuGuU-X8HIgCRsXZNlvNKBuOXnbqCk8W-Az5AiqBp1LTgqNKpGH31iLQYzHTBk_0f_Px_Nkw?purpose=inline)
-
-[medium.com](https://medium.com/%40vishal2159/when-traffic-spikes-stop-being-incidents-a-practical-guide-to-aws-auto-scaling-69be98260d15?utm_source=chatgpt.com)
 
 **Scenario:**
 
@@ -285,9 +277,6 @@ Beginner-friendly practical lab
 
 ### **Architecture**
 
-[EC2 Auto Scaling Group Simple Scaling policy with AWS CLI | by Sourav Karmakar | Medium](https://images.openai.com/static-rsc-4/IgckJmAI4JZ8ckctBW6zD9D6-BWKEyM48uOulVCp6kjzqLX8zhynj3_cfDcfnD5H6f6vIukvPpdlIBkTLznWUOFcgbAbumxd-XBgfejBZFdTZu662hZlSy_LGgI7DXQDb8wFBAHHgG5cQTxkPNqAQveegBs2NHvP5zORiOWzOVw?purpose=inline)
-
-[souravkarmakar96.medium.com](https://souravkarmakar96.medium.com/ec2-auto-scaling-simple-scaling-policy-with-aws-cli-2dad6db3cfa3?utm_source=chatgpt.com)
 
 ### **Step 1: Create a Launch Template**
 
