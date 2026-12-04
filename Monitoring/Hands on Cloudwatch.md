@@ -1,6 +1,5 @@
 # **EC2 CPU Alert via AWS CloudWatch**
 
-Step-by-Step Hands-on Lab
 
 **Lab Objective:**
 
