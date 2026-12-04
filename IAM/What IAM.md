@@ -69,6 +69,9 @@ flowchart TD
 ### 1. IAM User — one identity
 Represents **one person or application**, with its own name and credentials (separate from root). A new user has **no permissions** until a policy is attached.
 
+<img width="977" height="402" alt="image" src="https://github.com/user-attachments/assets/cafd1d0d-9088-411d-8458-05837e2a95fc" />
+
+
 Three ways a user proves identity:
 
 | Method | Used for |
@@ -84,6 +87,12 @@ A collection of users that share permissions. Attach the policy **once to the gr
 - A user can belong to many groups
 - Groups **cannot** contain other groups
 - Change the policy once and everyone is updated
+
+
+<img width="987" height="372" alt="image" src="https://github.com/user-attachments/assets/5675009e-f5c8-4dee-bfd4-76b810660047" />
+
+
+
 
 ### 3. IAM Policy — the permission document
 A **JSON document** that defines which actions are allowed or denied, and on which resources.
@@ -136,6 +145,10 @@ Example actions:
 
 ### 4. IAM Role — temporary access
 A role is **not a person**. A user, an AWS service or another account **assumes** it and receives **short-lived credentials**. No permanent password or access keys.
+
+
+<img width="1167" height="402" alt="image" src="https://github.com/user-attachments/assets/5dce40d2-eca4-457c-9d71-366984ec564a" />
+
 
 | Bad | Good |
 |---|---|
