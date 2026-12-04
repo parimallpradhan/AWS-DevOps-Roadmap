@@ -63,6 +63,9 @@ For an EC2 instance, CloudWatch can monitor:
 - Disk Write Operations
 - Status Check Failed
 
+<img width="871" height="557" alt="image" src="https://github.com/user-attachments/assets/d1bb5c51-1a85-4e3c-9873-65b93481e02e" />
+
+
 **Real-Time Example:**
 
 If CPU utilization is 80%, CloudWatch Metrics records this information so we can monitor the EC2 instance's performance.
