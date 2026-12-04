@@ -207,7 +207,8 @@ Click Next and then Create Alarm.
 
 <img width="1858" height="726" alt="image" src="https://github.com/user-attachments/assets/fa971f0a-4335-4946-b4f5-f807f3de25ec" />
 
-## **Practical 3: Test the CloudWatch Alarm**
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/351f65bc-2a8e-4543-bc0c-cd6b54f351f8" />
+
 
 Now Lets see how CloudWatch detects high CPU utilization.
 
@@ -270,7 +271,8 @@ If CPU utilization exceeds 70% for the configured evaluation period, the alarm s
 
 When stress stops and CPU returns to normal, the alarm should eventually return to OK.
 
-## **Practical 4: Create a CloudWatch Dashboard**
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/a7507174-6c68-4c36-b2a6-ae2aeed05744" />
+
 
 **Objective:** View EC2 monitoring information in one place.
 
