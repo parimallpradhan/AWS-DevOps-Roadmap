@@ -327,4 +327,3 @@ Reset checklist
 
 **AWS Documentation:** [Creating CloudWatch alarms that send email notifications](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AlarmThatSendsEmail.html?utm_source=chatgpt.com).
 
-**Teaching tip:** Ask students to intentionally increase CPU utilization and wait for the email. This makes the relationship between EC2, CloudWatch, CloudWatch Alarms, and SNS very easy to understand.
