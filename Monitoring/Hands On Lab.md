@@ -1,7 +1,7 @@
 
 # **AWS CloudWatch – Hands-on Lab**
 
-![Practical 1](https://img.shields.io/badge/PRACTICAL_1-Monitor_EC2_CPU_Utilization-orange?style=for-the-badge)
+ ![Practical 1](https://img.shields.io/badge/PRACTICAL_1-Monitor_EC2_CPU_Utilization-orange?style=for-the-badge)
 
 **Objective:** Monitor the CPU utilization of an existing EC2 instance using CloudWatch.
 
