@@ -161,6 +161,7 @@ Enter these values:
 | Evaluation periods | 1               |
 
 Click Next.
+<img width="1891" height="753" alt="image" src="https://github.com/user-attachments/assets/3914a3f7-7cda-4eba-9de1-37ec0b2bc0de" />
 
 
 ### **Step 4: Create Email Notification (SNS)**
@@ -168,10 +169,31 @@ Click Next.
 1. Under Notification, select In alarm.
 2. Click Create new topic.
 3. Topic name: `EC2-CPU-Alert`
+
+<img width="1878" height="772" alt="image" src="https://github.com/user-attachments/assets/c0b95905-2df0-43a7-99da-51ba564a6a78" />
+
+
 4. Enter your email address.
+
+
+<img width="1888" height="712" alt="image" src="https://github.com/user-attachments/assets/df0f5f44-d34d-44ef-bdef-af1caccf3a1e" />
+
+
 5. Create topic.
+
+<img width="1893" height="596" alt="image" src="https://github.com/user-attachments/assets/bca5bb7f-ce86-4a6d-befa-07951bd41526" />
+
+
 6. Open your email inbox.
+
+<img width="1822" height="247" alt="image" src="https://github.com/user-attachments/assets/b984832e-61e8-48bd-90d8-5915a7159ede" />
+
+
 7. Click Confirm subscription.
+
+<img width="1815" height="457" alt="image" src="https://github.com/user-attachments/assets/f7b16435-635c-49d8-9622-cafd236c6172" />
+
+
 
 ### **Step 5: Give Alarm Name**
 
@@ -182,12 +204,13 @@ Enter:
 Click Next and then Create Alarm.
 
 
+<img width="1886" height="571" alt="image" src="https://github.com/user-attachments/assets/7a86121c-69ce-4d61-a82a-a54518191b9d" />
 
-**What students learn:** CloudWatch can monitor EC2 metrics and send an email notification when a configured threshold is crossed.
+<img width="1858" height="726" alt="image" src="https://github.com/user-attachments/assets/fa971f0a-4335-4946-b4f5-f807f3de25ec" />
 
 ## **Practical 3: Test the CloudWatch Alarm**
 
-Now demonstrate how CloudWatch detects high CPU utilization.
+Now Lets see how CloudWatch detects high CPU utilization.
 
 ### **Step 1: Connect to EC2**
 
@@ -204,6 +227,8 @@ For Ubuntu:
 sudo apt update
 sudo apt install stress -y
 ```
+
+<img width="1872" height="137" alt="image" src="https://github.com/user-attachments/assets/4670a156-3a7d-4fd2-9c31-054a741b477c" />
 
 For Amazon Linux 2023:
 
@@ -224,6 +249,8 @@ Run:
 ```
 stress --cpu 1 --timeout 600
 ```
+<img width="1907" height="182" alt="image" src="https://github.com/user-attachments/assets/f8f51a84-4e4d-49c4-bd63-1114f53e2cda" />
+
 
 This generates CPU load for 10 minutes.
 
@@ -237,9 +264,10 @@ This generates CPU load for 10 minutes.
 6. Open CloudWatch Alarms and check the alarm state.
 7. Check your email for the SNS notification.
 
+<img width="1850" height="612" alt="image" src="https://github.com/user-attachments/assets/03ddb5d2-fbad-46c9-a542-540087c5eba3" />
 
 
-If CPU utilization exceeds 80% for the configured evaluation period, the alarm should change to ALARM.
+If CPU utilization exceeds 70% for the configured evaluation period, the alarm should change to ALARM.
 
 When stress stops and CPU returns to normal, the alarm should eventually return to OK.
 
@@ -251,15 +279,48 @@ When stress stops and CPU returns to normal, the alarm should eventually return 
 
 1. Open CloudWatch.
 2. Select **Dashboards**.
+
+<img width="1827" height="418" alt="image" src="https://github.com/user-attachments/assets/42693e13-bbc3-4d6f-b15c-b7ef6e56743e" />
+
 3. Click **Create Dashboard**.
+
+<img width="1917" height="618" alt="image" src="https://github.com/user-attachments/assets/d8d5cd62-3a41-4bda-bb16-35ea4ce2f138" />
+
+
 4. Enter dashboard name: `My-EC2-Dashboard`.
+
+<img width="1368" height="661" alt="image" src="https://github.com/user-attachments/assets/bfc0918b-e9e4-4192-bd33-53962ce46a12" />
+
+
+
 5. Select a Line widget.
+
+<img width="1462" height="640" alt="image" src="https://github.com/user-attachments/assets/fe57f33f-d8c0-4ea9-b771-4f8816965410" />
+
+
 6. Select EC2 → Per-Instance Metrics.
+
+<img width="1631" height="517" alt="image" src="https://github.com/user-attachments/assets/53626817-47bd-4032-94af-1fd26f5093de" />
+
+
 7. Choose CPUUtilization.
+
+<img width="1741" height="747" alt="image" src="https://github.com/user-attachments/assets/a9c23375-aa4c-4ed2-b102-dd258c9ef09f" />
+
+
 8. Add the widget.
 9. Save the dashboard.
 
+<img width="1848" height="696" alt="image" src="https://github.com/user-attachments/assets/203e36d9-50d6-4a45-9b3c-6a1f8469f15c" />
+<img width="1891" height="742" alt="image" src="https://github.com/user-attachments/assets/d8c0e238-0fb6-4046-b374-ced970cc1bc4" />
 
+<img width="1887" height="841" alt="image" src="https://github.com/user-attachments/assets/b9799cce-ac12-4178-ba66-150077b0e9ed" />
+
+
+<img width="1812" height="112" alt="image" src="https://github.com/user-attachments/assets/ddf69ea7-c00c-48aa-aeac-5f999e1e6492" />
+
+
+<img width="1752" height="543" alt="image" src="https://github.com/user-attachments/assets/0f5fda44-f5ef-465c-a563-e60e6351edda" />
 
 
 ## **Practical 5: Monitor S3 Bucket Metrics**
