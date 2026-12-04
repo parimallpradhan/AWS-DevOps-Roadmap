@@ -1,7 +1,7 @@
 
 # **AWS CloudWatch – Hands-on Lab**
 
-## **Practical 1: Monitor EC2 CPU Utilization**
+![Practical 1](https://img.shields.io/badge/PRACTICAL_1-Monitor_EC2_CPU_Utilization-orange?style=for-the-badge)
 
 **Objective:** Monitor the CPU utilization of an existing EC2 instance using CloudWatch.
 
@@ -90,9 +90,9 @@
 - CPU 50% = Server is doing moderate work.
 - CPU 90% = Server is doing heavy work.
 
+![Practical 2](https://img.shields.io/badge/PRACTICAL_2-Create_a_CloudWatch_Alarm-blue?style=for-the-badge)
 
-
-## **Practical 2: Create a CloudWatch Alarm**
+## <h3>➡️ **Practical 2: Create a CloudWatch Alarm** </h3>
 
 **Objective:** Create an alarm when EC2 CPU utilization goes above 80%.
 
