@@ -15,7 +15,7 @@ IAM is used to manage users, groups, roles, and permissions in AWS so that the r
 <img width="979" height="452" alt="image" src="https://github.com/user-attachments/assets/a3fee787-ae75-4858-a807-dfc2043d94c2" />
 
 
-**IAM = Authentication + Authorization**
+## **IAM = Authentication + Authorization**
 
 | Concept | Question it answers | Example |
 |---|---|---|
@@ -35,8 +35,6 @@ flowchart LR
     A[Developers Group] --> B[Developer Policy] --> C[View / Start / Stop EC2<br/>No delete]
     D[Finance Group] --> E[Finance Policy] --> F[View Billing<br/>No EC2]
 ```
----
-
 ## WHY DO WE USE IT?
 
 Gives **least-privilege access** with **no shared root password**. IAM itself is **free** (and global — no region selection).
