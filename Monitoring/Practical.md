@@ -377,15 +377,6 @@ When stress stops and CPU returns to normal, the alarm should eventually return 
 
 **Important:** S3 storage metrics are available daily, not in real time. S3 request metrics are a separate feature and may need to be enabled.
 
-## **Complete Practical Summary**
-
-| Practical             | What students will learn            | Difficulty   |
-| --------------------- | ----------------------------------- | ------------ |
-| 1. EC2 CPU Monitoring | View CPU utilization                | Easy         |
-| 2. CloudWatch Alarm   | Create CPU threshold alarm          | Easy         |
-| 3. Test Alarm         | Generate CPU load and receive email | Intermediate |
-| 4. Dashboard          | Display EC2 metrics visually        | Easy         |
-| 5. S3 Monitoring      | Monitor bucket size and objects     | Easy         |
 
 
 
