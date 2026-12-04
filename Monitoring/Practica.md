@@ -94,9 +94,7 @@ Enter:
 
 Click Next and then Create Alarm.
 
-[Demo CloudWatch - KodeKloud](https://images.openai.com/static-rsc-4/Qz3cmv0d3yC1uMf4ZfcTv0XvWXsTglQF-V_ImKB3R1rrzdlyCtrDNRyJuRlJawDEMMz-M65i9VTXa04zVfGm0w6MNX9og6d0UTgqnQ1nw8tQwoPJctlNN77HTClPzbE7EP_RNziPfTW8FByIeeftl7sDqkin1TDk5ZxkTbP353A?purpose=inline)
 
-[notes.kodekloud.com](https://notes.kodekloud.com/docs/AWS-IAM/Configure-AWS-IAM-at-Scale/Demo-CloudWatch/page?utm_source=chatgpt.com)
 
 **What students learn:** CloudWatch can monitor EC2 metrics and send an email notification when a configured threshold is crossed.
 
