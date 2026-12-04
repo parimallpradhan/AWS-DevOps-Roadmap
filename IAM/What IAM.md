@@ -1,6 +1,10 @@
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/1172ed7f-b135-4d27-b04c-3105a554ebbf" />
+
 # AWS IAM — Identity and Access Management
 
 > Users | Groups | Policies | Roles | MFA | Least Privilege
+
+
 
 ---
 
@@ -305,54 +309,67 @@ Create an IAM group `S3-Developers` with permission to **read** S3 objects. Crea
 ## Interview Q&A with realtime example
 
 **1. What is IAM?**
+
 **Ans:** Identity and Access Management. It controls who can access AWS resources and what actions they can perform, using users, groups, roles and policies.
 **Real-time example:** A company with 10 employees: developers get EC2 access, the Finance team gets billing only. Nobody shares one login.
 
 **2. What is an IAM user?**
+
 **Ans:** An identity for one person or application, with its own credentials. It has no permissions until a policy is attached.
 **Real-time example:** `rahul` is created for developer Rahul. On day one he cannot see anything in EC2 until he is added to the Developers group.
 
 **3. What is an IAM group?**
+
 **Ans:** A collection of IAM users. Permissions attached to the group apply to every member.
 **Real-time example:** 50 developers need the same access. Add them to one `Developers` group; changing the policy once updates all 50. A new hire joins the group and is productive on day one.
 
 **4. What is an IAM policy?**
+
 **Ans:** A JSON document that defines allowed or denied actions on resources. Default is deny; an explicit Deny beats any Allow.
 **Real-time example:** `EC2-ReadOnly-Policy` allows only `ec2:DescribeInstances`. Rahul can list instances but cannot stop or terminate them.
 
 **5. What is an IAM role?**
+
 **Ans:** An identity that provides temporary permissions, assumed by AWS services, applications or other trusted identities. It has a trust policy (who can assume) and a permissions policy (what it can do).
 **Real-time example:** A web app on EC2 reads images from S3. Attach `EC2-Demo-Role` to the instance; `aws s3 ls` works with no stored keys.
 
 **6. User vs Role?**
+
 **Ans:** A user is a long-term identity (usually a person) with a password or access keys. A role has no permanent credentials and gives temporary credentials to whoever assumes it.
 **Real-time example:** Rahul (employee) = user. The EC2 server running the app = role.
 
 **7. What is least privilege?**
+
 **Ans:** Giving only the minimum permissions needed for a job. Start with no access, add only what is needed, review and remove unused permissions.
 **Real-time example:** A developer needs to view, start and stop servers. Give `Describe`, `Start`, `Stop`, not `AdministratorAccess`. If his key leaks, the damage is limited.
 
 **8. Why shouldn't we use the root user for daily activities?**
+
 **Ans:** Root has complete, unlimited access to the account, and a leak would expose everything. Use limited IAM identities for daily work, enable MFA on root, and delete root access keys.
 **Real-time example:** An admin logs in as root on a shared laptop and the password leaks. The attacker can delete everything and billing. With a limited IAM admin user plus MFA, the blast radius is much smaller and CloudTrail shows who did what.
 
 **9. Authentication vs Authorization?**
+
 **Ans:** Authentication proves who you are; authorization decides what you can do.
 **Real-time example:** Rahul logs in with password + MFA (authentication). He then tries to terminate an instance and gets *Access Denied* (authorization).
 
 **10. A developer must not terminate EC2. How do you enforce it?**
+
 **Ans:** Create a policy allowing only Describe, Start and Stop, attach it to the Developers group, and test with a group member.
 **Real-time example:** `Developer-EC2-Policy` on the `Developers` group: Rahul can start and stop a test server but gets an explicit access denied when he tries to terminate it.
 
 **11. Should you store access keys inside an EC2 server?**
+
 **Ans:** No. Keys can leak and never expire. Attach an IAM role so the instance gets temporary, auto-rotating credentials.
 **Real-time example:** A backup script on EC2 uploads to S3. Instead of hard-coding keys in the script, attach a role with S3 write access.
 
 **12. Why enable MFA?**
+
 **Ans:** It requires a second proof (e.g. authenticator app code) so a stolen password alone cannot log in.
 **Real-time example:** An admin's password is phished. Without the 6-digit code from the admin's phone, the attacker still cannot sign in.
 
 **13. What are the types of policies?**
+
 **Ans:** AWS managed, customer managed, and inline. Prefer customer managed for reusability and auditing.
 **Real-time example:** Use AWS managed `AmazonEC2ReadOnlyAccess` while learning; write a customer managed `Developer-EC2-Policy` for production.
 
@@ -373,7 +390,3 @@ Create an IAM group `S3-Developers` with permission to **read** S3 objects. Crea
 
 **Summary:** IAM tells AWS **WHO** can do **WHAT** on **WHICH** resource.
 Always follow least privilege. Protect root and every user with MFA. Use **groups for people** and **roles for services**.
-
-**Suggested learning order:** User → Group → Policy → Permission → Role → Least Privilege → MFA → Hands-on
-
-**Next session:** access keys in depth, policy JSON, managed vs inline policies, trust policy vs permissions policy, and EC2 IAM roles.
