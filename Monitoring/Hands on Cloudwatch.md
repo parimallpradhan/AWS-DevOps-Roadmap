@@ -294,7 +294,7 @@ Your practical lab should demonstrate the following flow:
 
 **Important:** This practical creates an email notification only. If you want AWS to launch additional EC2 instances automatically, you must separately configure an EC2 Auto Scaling Group, scaling policy, and CloudWatch alarm integration. An alarm alone does not launch instances.
 
-## **Student Practical Checklist**
+
 
 **Lab progress**
 
