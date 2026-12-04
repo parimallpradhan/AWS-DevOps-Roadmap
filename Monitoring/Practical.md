@@ -1,12 +1,11 @@
 
-
-# **AWS CloudWatch – Beginner Hands-on Lab**
+# **AWS CloudWatch – Hands-on Lab**
 
 ## **Practical 1: Monitor EC2 CPU Utilization**
 
 **Objective:** Monitor the CPU utilization of an existing EC2 instance using CloudWatch.
 
-### **Step 1: Launch EC2 Instance**
+## **Step 1: Launch EC2 Instance**
 
 #### 1. Login to AWS Console.
 ####  2. Search for EC2.
@@ -38,7 +37,7 @@
 <img width="1903" height="371" alt="image" src="https://github.com/user-attachments/assets/67ea74d7-ecdb-4d16-8415-364684b128e8" />
 
 
-### **Step 2: Open CloudWatch**
+## **Step 2: Open CloudWatch**
 
 
 
@@ -73,7 +72,7 @@
 <img width="1876" height="752" alt="image" src="https://github.com/user-attachments/assets/42b8cb57-a503-4f17-ab15-c2a160d3b2d1" />
 
 
-### **Step 3: Select Your EC2 Instance**
+## **Step 3: Select Your EC2 Instance**
 
 #### 1. Find your EC2 instance ID.
 
@@ -97,7 +96,7 @@
 
 **Objective:** Create an alarm when EC2 CPU utilization goes above 80%.
 
-### **Step 1: Open Alarms**
+## **Step 1: Open Alarms**
 
 #### 1. Open CloudWatch.
 
@@ -117,7 +116,7 @@
 <img width="1863" height="730" alt="image" src="https://github.com/user-attachments/assets/54eff8e0-0608-4297-867d-73bb009521c7" />
 
 
-### **Step 2: Select CPU Metric**
+## **Step 2: Select CPU Metric**
 
 #### 1. Select EC2.
 
@@ -147,7 +146,7 @@
 <img width="1492" height="560" alt="image" src="https://github.com/user-attachments/assets/92f84deb-cea2-46ca-92bd-266c9315773d" />
 
 
-### **Step 3: Configure Conditions**
+## **Step 3: Configure Conditions**
 
 Enter these values:
 
@@ -164,7 +163,7 @@ Click Next.
 <img width="1891" height="753" alt="image" src="https://github.com/user-attachments/assets/3914a3f7-7cda-4eba-9de1-37ec0b2bc0de" />
 
 
-### **Step 4: Create Email Notification (SNS)**
+## **Step 4: Create Email Notification (SNS)**
 
 1. Under Notification, select In alarm.
 2. Click Create new topic.
@@ -195,7 +194,7 @@ Click Next.
 
 
 
-### **Step 5: Give Alarm Name**
+## **Step 5: Give Alarm Name**
 
 Enter:
 
@@ -212,14 +211,14 @@ Click Next and then Create Alarm.
 
 Now Lets see how CloudWatch detects high CPU utilization.
 
-### **Step 1: Connect to EC2**
+## **Step 1: Connect to EC2**
 
 1. Open EC2 Console.
 2. Select your EC2 instance.
 3. Click Connect.
 4. Connect using EC2 Instance Connect or SSH.
 
-### **Step 2: Install Stress Utility**
+## **Step 2: Install Stress Utility**
 
 For Ubuntu:
 
@@ -242,7 +241,7 @@ For Amazon Linux 2:
 sudo yum install stress -y
 ```
 
-### **Step 3: Generate CPU Load**
+## **Step 3: Generate CPU Load**
 
 Run:
 
@@ -254,7 +253,7 @@ stress --cpu 1 --timeout 600
 
 This generates CPU load for 10 minutes.
 
-### **Step 4: Check CloudWatch**
+## **Step 4: Check CloudWatch**
 
 1. Open CloudWatch.
 2. Navigate to Metrics.
