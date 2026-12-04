@@ -1,3 +1,5 @@
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/e3c6c477-4454-4699-9f42-33be32a21b81" />
+
 ## **1. What is Amazon S3?**
 
 Amazon S3 is an object storage service provided by AWS. We can store different types of data such as:
