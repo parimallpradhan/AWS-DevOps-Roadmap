@@ -331,12 +331,46 @@ When stress stops and CPU returns to normal, the alarm should eventually return 
 ### **Steps:**
 
 1. Open S3 Console.
+
+<img width="1887" height="547" alt="image" src="https://github.com/user-attachments/assets/b977ad36-e784-4d00-93eb-2365e9f7b50e" />
+
+
 2. Create a bucket or select an existing bucket.
+
+<img width="1892" height="505" alt="image" src="https://github.com/user-attachments/assets/b7ff963f-e74e-4d0b-bad7-534762e46be3" />
+
+
+<img width="1902" height="567" alt="image" src="https://github.com/user-attachments/assets/8ff59566-0a14-4746-b903-a8bf8a4bc2aa" />
+
+<img width="1826" height="735" alt="image" src="https://github.com/user-attachments/assets/6a440a63-fa39-4169-9164-192809027f0d" />
+
+
+<img width="1865" height="602" alt="image" src="https://github.com/user-attachments/assets/7635be62-890f-4494-908e-76a4a937a17b" />
+
+<img width="1887" height="622" alt="image" src="https://github.com/user-attachments/assets/be846915-c5a2-45df-8469-228699931a84" />
+
+
 3. Upload 2–3 files.
+
+<img width="1898" height="652" alt="image" src="https://github.com/user-attachments/assets/f69373ea-ec68-4162-94f8-ca07670094ce" />
+
+<img width="1851" height="735" alt="image" src="https://github.com/user-attachments/assets/ebb06dc1-d636-45d4-89da-83794494d4c9" />
+
+
 4. Open CloudWatch.
-5. Navigate to Metrics → All Metrics.
+
+<img width="1898" height="728" alt="image" src="https://github.com/user-attachments/assets/2094a71b-1d82-4664-b282-27053d018c63" />
+
+5. Navigate to Metrics → Classic metrics.
+
+<img width="1657" height="462" alt="image" src="https://github.com/user-attachments/assets/ff001a69-5851-4c6f-bbef-ce89d7348b5d" />
+
 6. Select S3.
+
+
 7. Select Storage Metrics.
+
+
 8. Find your bucket and view metrics such as:
    - BucketSizeBytes
    - NumberOfObjects
