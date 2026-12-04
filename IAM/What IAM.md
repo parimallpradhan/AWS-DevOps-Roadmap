@@ -4,13 +4,16 @@
 
 > Users | Groups | Policies | Roles | MFA | Least Privilege
 
-
-
 ---
 
 ## WHAT IS IT?
 
 IAM controls **who can sign in to AWS (authentication)** and **what they can do once inside (authorization)**.
+
+IAM is used to manage users, groups, roles, and permissions in AWS so that the right person gets the right access to the right resources.:
+
+<img width="979" height="452" alt="image" src="https://github.com/user-attachments/assets/a3fee787-ae75-4858-a807-dfc2043d94c2" />
+
 
 **IAM = Authentication + Authorization**
 
@@ -25,12 +28,13 @@ IAM controls **who can sign in to AWS (authentication)** and **what they can do 
 
 **Real-world problem:** A company has 10 employees. Developers should access EC2 but must not delete production resources. The Finance team should access billing but not EC2. IAM solves this by giving each team only the permissions its job needs.
 
+<img width="1162" height="401" alt="image" src="https://github.com/user-attachments/assets/7eeaaacd-85d9-42ea-a819-0c8104449a82" />
+
 ```mermaid
 flowchart LR
     A[Developers Group] --> B[Developer Policy] --> C[View / Start / Stop EC2<br/>No delete]
     D[Finance Group] --> E[Finance Policy] --> F[View Billing<br/>No EC2]
 ```
-
 ---
 
 ## WHY DO WE USE IT?
