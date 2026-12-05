@@ -1,3 +1,6 @@
+<img width="90" height="90" alt="image" src="https://github.com/user-attachments/assets/a9650037-283d-4f45-9daa-ae8256b8d9de" />
+
+
 # **AWS Auto Scaling**
 
 ## **1. WHAT IS IT?**
