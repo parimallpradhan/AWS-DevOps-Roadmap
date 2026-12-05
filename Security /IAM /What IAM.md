@@ -418,5 +418,7 @@ Create an IAM group `S3-Developers` with permission to **read** S3 objects. Crea
 | Authentication | "Who are you?" |
 | Authorization | "What can you do?" |
 
-**Summary:** IAM tells AWS **WHO** can do **WHAT** on **WHICH** resource.
+**Summary:** 
+
+IAM tells AWS **WHO** can do **WHAT** on **WHICH** resource.
 Always follow least privilege. Protect root and every user with MFA. Use **groups for people** and **roles for services**.
