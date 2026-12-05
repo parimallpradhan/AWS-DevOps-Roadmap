@@ -1,3 +1,6 @@
+
+<img width="99" height="99" alt="image" src="https://github.com/user-attachments/assets/95bbc40d-bfb5-477a-a79b-eb4e046a44c6" />
+
 # **AWS KMS – Key Management Service | Security**
 
 ## **1. WHAT IS IT?**
