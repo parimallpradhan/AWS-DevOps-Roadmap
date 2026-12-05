@@ -4,6 +4,8 @@
 
 > Users | Groups | Policies | Roles | MFA | Least Privilege
 
+<img width="635" height="300" alt="image" src="https://github.com/user-attachments/assets/89c7f9e5-bf63-44f0-9d7c-3c618e98e4b7" />
+
 ---
 
 ## WHAT IS IT?
